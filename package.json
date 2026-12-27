@@ -1,0 +1,14 @@
+{
+  "name": "@authika/vue",
+  "version": "0.1.0-dev.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": "./index.mjs",
+  "types": "./index.d.mts",
+  "files": ["index.mjs", "index.d.mts"],
+  "scripts": { "test": "node --test index.test.mjs", "types": "tsc --noEmit --strict --skipLibCheck --module NodeNext --target ES2022 --lib ES2022,DOM types.test.mts" },
+  "dependencies": { "@authika/js": "git+https://github.com/authika-io/authika-js.git#8e57e6cb9d2cf5a11d5f02708ac32a57d7ef51de" },
+  "peerDependencies": { "vue": "^3.5.0", "vue-router": "^5.0.0" },
+  "devDependencies": { "vue": "3.5.48", "vue-router": "5.7.7", "jsdom": "31.3.0", "typescript": "6.0.3" }
+}
